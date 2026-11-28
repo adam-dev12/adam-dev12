@@ -1,22 +1,22 @@
 <p align="center">
-  <img src="https://github-readme-stats-seven-black-76.vercel.app/api?username=dercode-solutions-2025&show_icons=true" />
+  <img src="https://github-readme-stats-seven-black-76.vercel.app/api?username=adam-dev&show_icons=true" />
   <img src="https://github-readme-stats-seven-black-76.vercel.app/api/top-langs/?username=dercode-solutions-2025"/>
 </p>
 
 
-# dercode-solutions-2025
+# adam-dev
 
 ## What I'm Doing ✏️
-Right now I am working on Aero, my first compiler, not to mention my first multi-pass compiler.
+Right now I'm working on language development, and experimenting around with VMs and such.
 
 ## Projects 📑
 Right now I'm working on:
-- Making my interpreter (**Aero**)
+- Making my transpiler (**Surf**)
 
 ## Goals ⚽
-- Learning Python
+- Mastering Python
 - Making my own programming language
-- Learning C++
+- Mastering C++
 - Making my own CPU/Assembler
 - Making my own kernel/shell
 
@@ -26,11 +26,11 @@ Right now I'm working on:
 
 ## Things I Enjoy 😀
 - Playing Elden Ring
-- Playing Enlisted
+- Playing GTA 6
 - Watching YouTube
 - Learning new things
 - Reading
-- Coding
+- Coding/Programming
 
 ## My Favorite Things 👍
 - Elden Ring
@@ -45,9 +45,6 @@ Right now I'm working on:
 - Python
 - C++
 
-## Repositories 🖥
-- I have 50 repos, with around a dozen of them being private.
----
 ## Highlighted Repo ⭐
-- [aero-lang](https://github.com/dercode-solutions-2025/aero-lang)
+- [aero-lang](https://github.com/dercode-solutions-202/aero-lang)
 ## Goodbye, and have a good day! 👋
