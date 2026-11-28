@@ -1,6 +1,6 @@
 <p align="center">
-  <img src="https://github-readme-stats-seven-black-76.vercel.app/api?username=adam-dev&show_icons=true" />
-  <img src="https://github-readme-stats-seven-black-76.vercel.app/api/top-langs/?username=adam-dev"/>
+  <img src="https://github-readme-stats-seven-black-76.vercel.app/api?username=adam-dev12&show_icons=true" />
+  <img src="https://github-readme-stats-seven-black-76.vercel.app/api/top-langs/?username=adam-dev12"/>
 </p>
 
 
